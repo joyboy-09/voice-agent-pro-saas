@@ -1,0 +1,245 @@
+{
+  "product": {
+    "name": "Voice Agent Pro",
+    "tagline": "Your Intelligent Multilingual AI Voice Assistant",
+    "version": "1.0",
+    "languages_supported": ["English", "Telugu", "Tamil", "Hindi", "Malayalam"],
+    "contact": {
+      "support": "support@voiceagentpro.in",
+      "website": "www.voiceagentpro.in"
+    }
+  },
+  "overview": {
+    "description": "A next-generation, AI-powered personal voice assistant designed to be your intelligent everyday companion with a warm, sweet female voice and seamless multilingual capabilities.",
+    "mission": "To empower every individual — regardless of their language — with an intelligent, always-on voice assistant that understands context, manages daily life seamlessly.",
+    "use_cases": ["morning_schedule", "private_documents", "medication_reminders", "scheduled_calls"]
+  },
+  "capabilities": [
+    { "category": "Language", "feature": "5-Language Multilingual AI", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "Voice", "feature": "Sweet Female TTS Voice", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "Reminders", "feature": "Smart Daily Reminders", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "Calls", "feature": "Scheduled Call Management", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "Files", "feature": "Personal File Access & Read-Aloud", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "Calendar", "feature": "Intelligent Calendar Management", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "Tasks", "feature": "Daily Task Automation", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "Notes", "feature": "Voice-to-Text Note Taking", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "Alarms", "feature": "Smart Alarm System", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "Health", "feature": "Health & Wellness Tracking", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "News", "feature": "Personalized News Briefings", "languages": ["EN", "TE", "TA", "HI", "ML"] },
+    { "category": "Shopping", "feature": "Shopping List Manager", "languages": ["EN", "TE", "TA", "HI", "ML"] }
+  ],
+  "language_and_voice": {
+    "supported_languages": [
+      { "code": "EN", "name": "English", "native": "English", "voice_details": "International English with neutral, professional tone." },
+      { "code": "TE", "name": "Telugu", "native": "తెలుగు", "voice_details": "Native Telugu speech synthesis with authentic intonation." },
+      { "code": "TA", "name": "Tamil", "native": "தமிழ்", "voice_details": "Clear and expressive Tamil voice supporting formal and colloquial phrases." },
+      { "code": "HI", "name": "Hindi", "native": "हिंदी", "voice_details": "Standard Hindi (Khari Boli) with Hindustani warmth." },
+      { "code": "ML", "name": "Malayalam", "native": "മലയാളം", "voice_details": "Precise Malayalam pronunciation with naturally flowing female voice." }
+    ],
+    "voice_persona": {
+      "characteristics": ["Sweet Gentle Female Voice", "Natural Prosody", "Emotional Sensitivity", "Accent Authenticity", "Speed Control", "Pitch Customization"],
+      "speed_range": { "min": 0.5, "max": 2.0, "default": 1.0 },
+      "pitch_options": ["Low", "Medium", "High"]
+    }
+  },
+  "everyday_features": {
+    "reminder_system": {
+      "types": [
+        { "type": "Medication Reminders", "description": "Set precise times for daily medications with dose details spoken aloud." },
+        { "type": "Meeting Reminders", "description": "Sync with calendar and receive 15-min, 5-min, and 1-min pre-alerts." },
+        { "type": "Birthday & Anniversary", "description": "Reminder the day before and on the day of special occasions." },
+        { "type": "Task Deadline Reminders", "description": "Voice alerts at 24 hours, 2 hours, and 30 minutes before deadlines." },
+        { "type": "Recurring Reminders", "description": "Daily, weekly, monthly or custom intervals." },
+        { "type": "Location-Based Reminders", "description": "Triggered when you arrive at or leave a specific location." },
+        { "type": "Smart Snooze", "description": "Snooze reminders by voice for a specified duration." },
+        { "type": "Priority Reminders", "description": "High / Medium / Low priority with special alert tones for urgent ones." }
+      ],
+      "sample_commands": {
+        "EN": ["Remind me to take my blood pressure medicine every morning at 8 AM", "Set a reminder for tomorrow at 3 PM to call the bank"],
+        "TE": ["రేపు ఉదయం 7 గంటలకు వ్యాయామం చేయమని నాకు గుర్తు చేయి"],
+        "TA": ["நாளை காலை 6 மணிக்கு எழுந்திரிக்க நினைவூட்டு"],
+        "HI": ["मुझे कल सुबह 7 बजे दवाई लेने की याद दिलाओ"],
+        "ML": ["നാളെ രാവിലെ 8 മണിക്ക് ഡോക്ടറെ കാണാൻ ഓർമ്മിപ്പിക്കൂ"]
+      }
+    },
+    "call_schedule": {
+      "features": [
+        { "feature": "Scheduled Call Alerts", "description": "Voice alerts 10 and 1 minute before scheduled calls." },
+        { "feature": "Auto-Dial", "description": "Auto-initiate calls at scheduled time with permission." },
+        { "feature": "Conference Call Prep", "description": "Briefing before group calls — participants, agenda, and notes." },
+        { "feature": "Call Notes Dictation", "description": "Dictate notes after a call, saved as text record." },
+        { "feature": "Missed Call Awareness", "description": "Alerts to reschedule missed calls immediately." },
+        { "feature": "Recurring Call Schedules", "description": "Set weekly or bi-weekly recurring calls." },
+        { "feature": "Contact Quick-Dial", "description": "Say a contact name to initiate a call instantly." }
+      ],
+      "sample_commands": {
+        "EN": ["Schedule a call with Ravi at 4 PM tomorrow and remind me 15 minutes before", "Call Mom every Sunday evening at 7 PM"],
+        "TE": ["రేపు 11 గంటలకు ఆఫీస్ మీటింగ్ కాల్ సెట్ చేయి"],
+        "TA": ["நாளை பிற்பகல் 3 மணிக்கு அம்மாவிற்கு கால் செய்ய நினைவூட்டு"]
+      }
+    },
+    "personal_file_access": {
+      "features": [
+        { "feature": "File Search by Voice", "description": "Locate files by name or keyword instantly." },
+        { "feature": "Read-Aloud Documents", "description": "Have PDFs, Word docs, or text files read aloud." },
+        { "feature": "Voice-Created Notes", "description": "Dictate notes saved with timestamp and category." },
+        { "feature": "Folder Navigation", "description": "Navigate folders verbally." },
+        { "feature": "File Summary", "description": "Request summaries of long documents." },
+        { "feature": "File Sharing by Voice", "description": "Share files via WhatsApp or email by voice." },
+        { "feature": "Image Description", "description": "AI vision describes images in your files." },
+        { "feature": "Secure Access", "description": "Biometric or PIN authentication before file access." }
+      ]
+    },
+    "task_management": {
+      "features": [
+        { "feature": "Morning Briefing", "description": "Full day schedule, tasks, weather, and news read aloud." },
+        { "feature": "To-Do List Management", "description": "Add, remove, complete, and review tasks by voice." },
+        { "feature": "Priority Sorting", "description": "Auto-ranked tasks by deadline and importance." },
+        { "feature": "Focus Mode", "description": "Silence non-critical notifications during work hours." },
+        { "feature": "Daily Goal Tracking", "description": "Set and track daily goals with voice check-ins." },
+        { "feature": "Habit Tracker", "description": "Track daily habits with voice confirmations." },
+        { "feature": "Shopping Lists", "description": "Add items by voice; share before shopping." },
+        { "feature": "Work Timer (Pomodoro)", "description": "25-minute focus timer with break alerts by voice." }
+      ]
+    },
+    "calendar_management": {
+      "features": [
+        "Create, edit, delete calendar events by voice",
+        "Sync with Google Calendar, Outlook, phone calendar",
+        "Daily, weekly, monthly schedule summaries",
+        "Smart suggestions for free time slots",
+        "Festival and holiday alerts in regional languages",
+        "Birthday tracker integrated with contacts",
+        "Travel time estimation for appointments"
+      ],
+      "sync_apps": ["Google Calendar", "Outlook Calendar", "Phone Calendar"]
+    }
+  },
+  "voice_interaction_guide": {
+    "wake_words": [
+      { "language": "English", "code": "EN", "wake_word": "Hey Agent", "alternate": "Hello Agent" },
+      { "language": "Telugu", "code": "TE", "wake_word": "అరె ఏజంట్", "transliteration": "Are Agent" },
+      { "language": "Tamil", "code": "TA", "wake_word": "வணக்கம் ஏஜென்ட்", "transliteration": "Vanakkam Agent" },
+      { "language": "Hindi", "code": "HI", "wake_word": "नमस्ते एजेंट", "transliteration": "Namaste Agent" },
+      { "language": "Malayalam", "code": "ML", "wake_word": "ഹലോ ഏജന്റ്", "transliteration": "Hello Agent" }
+    ],
+    "command_reference": [
+      { "category": "Reminders", "commands": { "EN": "Remind me at 6 PM", "TE": "నాకు 6 కి గుర్తు చేయి", "HI": "मुझे 6 बजे याद दिलाओ" } },
+      { "category": "Calls", "commands": { "EN": "Call Ravi now", "TA": "ராவியை இப்போது அழை", "ML": "ഇപ്പോൾ രവിയെ വിളിക്കൂ" } },
+      { "category": "Files", "commands": { "EN": "Open my resume", "TE": "నా రెజ్యూమే తెరువు", "HI": "मेरा रेज़्यूमे खोलो" } },
+      { "category": "Calendar", "commands": { "EN": "What's on my schedule today?", "TA": "இன்று என் அட்டவணை என்ன?" } },
+      { "category": "Notes", "commands": { "EN": "Save a note", "ML": "ഒരു കുറിപ്പ് സേവ് ചെയ്യൂ", "HI": "नोट सेव करो" } },
+      { "category": "Alarms", "commands": { "EN": "Set alarm for 6 AM", "TE": "ఉదయం 6 కి అలారం పెట్టు", "TA": "6 மணிக்கு அலாரம் வை" } },
+      { "category": "Weather", "commands": { "EN": "What's the weather today?", "HI": "आज मौसम कैसा है?", "ML": "ഇന്ന് കാലാവസ്ഥ എന്ത്?" } },
+      { "category": "Navigation", "commands": { "EN": "Navigate to nearest hospital", "TE": "దగ్గర ఆసుపత్రికి దారి చూపించు" } },
+      { "category": "Timer", "commands": { "EN": "Start a 25-minute timer", "TA": "25 நிமிட டைமர் தொடங்கு" } },
+      { "category": "Shopping", "commands": { "EN": "Add milk to my shopping list", "HI": "खरीदारी सूची में दूध जोड़ो" } }
+    ]
+  },
+  "daily_routine_workflow": [
+    {
+      "period": "Morning",
+      "time_range": "6:00 AM – 9:00 AM",
+      "tasks": ["Alarm wake-up greeting", "Morning briefing with schedule, weather, news", "Medication reminder", "Voice note review"]
+    },
+    {
+      "period": "Work Hours",
+      "time_range": "9:00 AM – 6:00 PM",
+      "tasks": ["Meeting alerts 15 and 5 minutes before", "Task check-ins", "File access on voice command", "Scheduled call reminders", "Pomodoro focus timers", "Post-call note dictation"]
+    },
+    {
+      "period": "Evening",
+      "time_range": "6:00 PM – 10:00 PM",
+      "tasks": ["Evening briefing with completed tasks summary", "Shopping list review", "Family call reminders", "Health check-in", "Relaxation mode with music"]
+    },
+    {
+      "period": "Night",
+      "time_range": "10:00 PM – 12:00 AM",
+      "tasks": ["Wind-down screen time alert", "Next day calendar preview", "Voice journaling", "Set morning alarm by voice"]
+    }
+  ],
+  "advanced_features": {
+    "ai_contextual_understanding": {
+      "capabilities": [
+        "Remembers name, relationships, and personal preferences",
+        "Understands vague requests like 'Call the usual person'",
+        "Multi-turn conversations without repeating context",
+        "Emotion detection with calming response"
+      ]
+    },
+    "privacy_and_security": [
+      { "feature": "On-Device Processing", "description": "All personal data processed on-device — no cloud upload." },
+      { "feature": "Biometric Lock", "description": "Fingerprint or face ID required for personal files." },
+      { "feature": "Voice PIN", "description": "Secret voice PIN for sensitive commands." },
+      { "feature": "Auto Lock", "description": "Secure mode after 5 minutes of inactivity." },
+      { "feature": "Data Encryption", "description": "AES-256 encryption for all stored data." },
+      { "feature": "No Ads, No Tracking", "description": "Never sells data or shows ads." }
+    ],
+    "integrations": [
+      { "app": "Google Calendar", "category": "Productivity", "action": "sync" },
+      { "app": "Outlook Calendar", "category": "Productivity", "action": "sync" },
+      { "app": "WhatsApp", "category": "Communication", "action": "share" },
+      { "app": "Telegram", "category": "Communication", "action": "share" },
+      { "app": "Spotify", "category": "Music", "action": "playback" },
+      { "app": "YouTube Music", "category": "Music", "action": "playback" },
+      { "app": "Uber", "category": "Transport", "action": "book" },
+      { "app": "Ola", "category": "Transport", "action": "book" },
+      { "app": "Swiggy", "category": "Food", "action": "order" },
+      { "app": "Zomato", "category": "Food", "action": "order" },
+      { "app": "Alexa", "category": "Smart Home", "action": "bridge" },
+      { "app": "Google Home", "category": "Smart Home", "action": "bridge" },
+      { "app": "Google Fit", "category": "Health", "action": "sync" },
+      { "app": "Apple Health", "category": "Health", "action": "sync" }
+    ]
+  },
+  "settings": [
+    { "setting": "Primary Language", "options": ["English", "Telugu", "Tamil", "Hindi", "Malayalam"], "default": "English" },
+    { "setting": "Secondary Language", "options": ["English", "Telugu", "Tamil", "Hindi", "Malayalam"], "default": null },
+    { "setting": "Voice Speed", "options": [0.5, 0.75, 1.0, 1.25, 1.5, 2.0], "default": 1.0 },
+    { "setting": "Voice Pitch", "options": ["Low", "Medium", "High"], "default": "Medium" },
+    { "setting": "Wake Word", "options": ["Custom"], "default": "Hey Agent" },
+    { "setting": "Briefing Time", "options": ["Custom"], "default": "06:00" },
+    { "setting": "Theme", "options": ["Light", "Dark", "Auto"], "default": "Auto" },
+    { "setting": "Notification Style", "options": ["Voice only", "Voice + Visual", "Silent mode"], "default": "Voice + Visual" },
+    { "setting": "Privacy Mode", "options": ["Full privacy (on-device only)", "Cloud sync (for backups)"], "default": "Full privacy (on-device only)" },
+    { "setting": "Do Not Disturb", "options": ["Custom hours"], "default": null }
+  ],
+  "troubleshooting": [
+    { "issue": "Agent doesn't understand my language", "solution": "Go to Settings > Language > Set Primary Language. Ensure microphone permissions are enabled." },
+    { "issue": "Voice is too fast / slow", "solution": "Settings > Voice > Speed — adjust to your comfort level." },
+    { "issue": "Reminder didn't trigger", "solution": "Check Do Not Disturb settings. Ensure notification permissions are enabled." },
+    { "issue": "File not found by voice", "solution": "Ensure the file is indexed: Settings > Files > Re-index personal files." },
+    { "issue": "Call not auto-dialed", "solution": "Enable 'Auto Dial' permission under Settings > Calls > Allow auto-dialing." },
+    { "issue": "Wake word not working", "solution": "Re-train wake word under Settings > Wake Word > Retrain." },
+    { "issue": "Voice sounds robotic", "solution": "Update to the latest voice pack: Settings > Voice > Download Voice Packs." },
+    { "issue": "How do I change language mid-conversation?", "solution": "Say 'Switch to Telugu' / 'Tamil mein bolein' anytime — no settings change needed." },
+    { "issue": "Can I use Voice Agent Pro offline?", "solution": "Core features (reminders, alarms, file access) work offline. Internet required for news, weather, and booking." },
+    { "issue": "Is my data safe?", "solution": "Yes. Personal data is encrypted and never shared." }
+  ],
+  "technical_specifications": {
+    "supported_os": ["Android 9.0+", "iOS 14+", "Windows 10+", "macOS 11+"],
+    "ai_engine": "Large Language Model (LLM) + Multilingual NLP Stack",
+    "tts_technology": "Neural Text-to-Speech (Sweet Female Voice, 5 Languages)",
+    "stt_technology": "Multilingual Speech Recognition — 95%+ accuracy",
+    "minimum_ram": "3 GB (4 GB recommended)",
+    "storage_required": "500 MB base + 300 MB per language voice pack",
+    "offline_capability": "Core features offline; AI features need internet",
+    "data_encryption": "AES-256 for stored data; TLS 1.3 for data in transit",
+    "battery_impact": "Low — background listening uses adaptive duty cycling"
+  },
+  "getting_started": {
+    "steps": [
+      "Download Voice Agent Pro from the App Store or Play Store",
+      "Open the app and tap 'Get Started' — grant microphone and notification permissions",
+      "Select your primary language: English / Telugu / Tamil / Hindi / Malayalam",
+      "Choose or record your wake word (default: 'Hey Agent')",
+      "Set your name — the agent will greet you personally",
+      "Configure your morning briefing time",
+      "Link your calendar (Google Calendar / Outlook)",
+      "Set up file access permissions for personal file management",
+      "Download additional voice packs for offline use (optional)",
+      "Say your wake word and welcome your new AI assistant!"
+    ],
+    "first_command_tip": "After setup, say: 'Hey Agent, give me a tour of what you can do!'"
+  }
+}
